@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Salon</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+
+    /* Global */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #fff;
+      color: #555;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    .header {
+      width: 100%;
+      padding: 20px 40px;
+      background: #ff9acb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    .header h1 {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .header a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 500;
+      margin-left: 20px;
+    }
+
+    /* Services Section */
+    .services {
+      width: 90%;
+      margin: 60px auto;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 38px;
+      color: #ff4f8b;
+      margin-bottom: 15px;
+    }
+
+    .services p {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    /* Service Cards */
+    .service-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+    }
+
+    .service-card {
+      background: #ffe6f2;
+      width: 280px;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+
+    .service-card:hover {
+      background: #ffd2e8;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(255, 79, 139, 0.2);
+    }
+
+    .service-card i {
+      font-size: 40px;
+      color: #ff4f8b;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      font-size: 22px;
+      color: #ff4f8b;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* Social Icons */
+    .icons {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .icons i {
+      font-size: 22px;
+      color: #ff4f8b;
+      background: #ffe6f2;
+      padding: 12px;
+      border-radius: 50%;
+      transition: 0.3s ease-in-out;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .icons i:hover {
+      background: #ff4f8b;
+      color: #fff;
+      transform: translateY(-5px) scale(1.1);
+      box-shadow: 0 6px 15px rgba(255, 79, 139, 0.4);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 50px;
+      padding: 20px;
+      text-align: center;
+      background: #ff9acb;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+      }
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Our Salon</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section class="services">
+    <h2>Our Services</h2>
+    <p>We offer a wide range of beauty services designed to make you feel confident and beautiful.</p>
+
+    <div class="service-row">
+
+      <div class="service-card">
+        <i class="fas fa-cut"></i>
+        <h3>Hair Cutting</h3>
+        <p>Get the perfect hairstyle with our expert stylists and premium care services.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-air-freshener"></i>
+        <h3>Facial Spa</h3>
+        <p>Relax and refresh your skin with our rejuvenating facial treatments.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-brush"></i>
+        <h3>Makeup</h3>
+        <p>Flawless makeup for weddings, parties, events, and professional photoshoots.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-spa"></i>
+        <h3>Body Massage</h3>
+        <p>Let go of stress and relax with our soothing and healing massage services.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-hand-sparkles"></i>
+        <h3>Manicure</h3>
+        <p>Give your hands the care they deserve with our luxurious manicure treatment.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-shoe-prints"></i>
+        <h3>Pedicure</h3>
+        <p>Pamper your feet with our relaxing and refreshing pedicure services.</p>
+      </div>
+
+    </div>
+
+    <!-- Social Icons -->
+    <div class="icons">
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-linkedin-in"></i>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 Salon Website — All Rights Reserved
+  </div>
+
+</body>
+</html>
